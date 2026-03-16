@@ -1,0 +1,50 @@
+{
+  "name": "Budgeto — Il tuo piano tranquillo",
+  "short_name": "Budgeto",
+  "description": "Gestisci budget, obiettivi di risparmio e analisi delle spese in modo semplice e tranquillo.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f1ec",
+  "theme_color": "#ffffff",
+  "lang": "it-IT",
+  "categories": ["finance", "utilities"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "file_handlers": [
+    {
+      "action": "/index.html",
+      "accept": {
+        "application/x-ofx": [".ofx"],
+        "text/csv": [".csv"],
+        "application/vnd.intu.qfx": [".qif", ".qfx"]
+      }
+    }
+  ],
+  "share_target": {
+    "action": "/index.html",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "files": [
+        {
+          "name": "file",
+          "accept": [".ofx", ".qif", ".qfx", ".csv", "text/csv"]
+        }
+      ]
+    }
+  }
+}
